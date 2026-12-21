@@ -33,8 +33,7 @@ The interactive dashboard provides insights into restaurant distribution, online
 | Average Rating | 2.89/5 |
 
  Dashboard Preview
-
-![Zomato Restaurant Analysis Dashboard](Screenshots/Zomato_Dashboard.png)
+(Screenshots/Zomato_Dashboard.png)
 
 Dashboard Features
  1. Restaurant Analysis
