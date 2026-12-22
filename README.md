@@ -67,10 +67,9 @@ Compared average cost for two across countries.
 10. Average restaurant rating is 2.89.
 
  7. Dashboard Preview
-
 zomato Restaurant . Dashboard.png
 
- 8. Project Structure
+ 9. Project Structure
 
 - Dashboard: Power BI report.
 - Dataset: Source Excel file.
